@@ -1,0 +1,27 @@
+schema_version = "1.0.0"
+
+id = "pollinations"
+version = "0.1.0"
+name = "Pollinations"
+tagline = "Textures from a prompt, paid from your own Pollinations balance"
+maintainer = "agapovpavel387-code <agapovpavel387-code@users.noreply.github.com>"
+type = "add-on"
+
+tags = ["3D View", "Material", "Object"]
+blender_version_min = "4.2.0"
+license = ["SPDX:MIT"]
+copyright = [
+  "2026 agapovpavel387-code",
+]
+
+[permissions]
+network = "Generate images with the Pollinations API"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/tests/",
+  "/screenshots/",
+  "*.zip",
+]
